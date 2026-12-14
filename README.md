@@ -11,7 +11,7 @@ Cada projeto terá sua própria pasta.
 
 | Projeto | Objetivo | Conceitos | Status |
 | --- | --- | --- | --- |
-| ContaBanco | Simular a abertura de uma conta bancária pelo terminal | Variáveis, tipos de dados, Scanner e concatenação | Planejado |
+| ContaBanco | Simular a abertura de uma conta bancária pelo terminal | Variáveis, tipos de dados, Scanner e concatenação | Concluido |
 
 ## Autor
 
