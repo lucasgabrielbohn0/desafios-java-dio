@@ -11,9 +11,9 @@ Cada projeto terá sua própria pasta.
 
 | Projeto | Objetivo | Conceitos | Status |
 | --- | --- | --- | --- |
-| ContaBanco | Simular a abertura de uma conta bancária pelo terminal | Variáveis, tipos de dados, Scanner e concatenação | Concluido |
+| [ContaBanco](./ContaBanco) | Simular a abertura de uma conta bancária pelo terminal | Variáveis, tipos de dados, Scanner e concatenação | Concluído |
+| [DesafioControleFluxo](./DesafioControleFluxo) | Realizar uma contagem com base na diferença entre dois números | Estruturas condicionais, laços de repetição e exceções personalizadas | Concluído |
 
-| DesafioControleFluxo | Realizar uma contagem com base na diferença entre dois números | Estruturas condicionais, laços de repetição e exceções personalizadas | Concluído |
 
 ## Autor
 
